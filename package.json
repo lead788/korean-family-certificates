@@ -1,6 +1,6 @@
 {
   "name": "korean-family-certificates",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "기본·가족관계·혼인관계·입양관계 증명서를 본인 승인으로 조회하는 Node.js 라이브러리 | Retrieve Korean basic, family, marriage and adoption certificates with the owner's own approval.",
   "keywords": [
     "korean",
